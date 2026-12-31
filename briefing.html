@@ -75,11 +75,9 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
 @media (hover:hover){.opt input:not(:checked):not(:disabled):hover+span{border-color:var(--ink)}}
 
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
-.cards.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .cards .opt>span{display:block;height:100%;padding:0;transition:box-shadow .12s}
 .cards .sp{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:124px;padding:10px;overflow:hidden;background:#ECEAE4;color:#0A0A0B;font-weight:400}
 .cards .sp svg{flex:none}
-.cards .pl{flex-direction:row;align-items:stretch;gap:0;padding:0;height:92px} .pl i{flex:1}
 .cards .lb{display:block;padding:10px 12px 11px;font-size:15px;line-height:1.25}
 .cards .opt input:checked+span{box-shadow:5px 5px 0 var(--uvf)}
 .cards .opt input:disabled+span .sp{opacity:.4}
@@ -114,7 +112,7 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
 
 @media (min-width:861px){.bar{display:none} .prog{position:static;padding:0;margin-bottom:14px}}
 @media (max-width:860px){
-  .idx{display:none} .cards,.cards.c4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .idx{display:none} .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   main{display:block;padding-top:14px!important}
   .intro{position:static;margin-bottom:26px} .intro.off{display:none}
   h1{font-size:clamp(46px,15vw,88px)} .lede{margin-top:16px}
@@ -202,7 +200,6 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
         <p class="why">Escolha pelo gosto, sem pensar muito. São direções de conversa, não o desenho final.</p>
         <fieldset class="q"><legend>Que tipo de logotipo combina com você?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards" id="tipo" data-l="Tipo de logotipo" data-n="tipo" data-max="2"></div></fieldset>
         <fieldset class="q"><legend>E que jeito de letra?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards" id="letra" data-l="Letra" data-n="letra" data-max="2"></div></fieldset>
-        <fieldset class="q"><legend>Que família de cores?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards c4" id="paleta" data-l="Família de cores" data-n="paleta" data-max="2"></div></fieldset>
         <div class="q"><label class="t" for="cores">Alguma cor que você faz questão, ou que quer evitar?</label><textarea class="in" id="cores" name="cores" data-l="Cores" maxlength="300"></textarea></div>
         <div class="q"><label class="t" for="ideia">Já imagina algum símbolo ou desenho?</label><p class="h" id="ideia-h">Pode ser um objeto, um lugar, uma história de família.</p><textarea class="in" id="ideia" name="ideia" data-l="Símbolo que imagina" maxlength="400"></textarea></div>
         <div class="q"><label class="t" for="refs">Quais marcas você admira, e por quê?</label><p class="h" id="refs-h">Podem ser de qualquer área. O porquê ajuda mais do que o nome.</p><textarea class="in" id="refs" name="refs" data-l="Marcas que admira" maxlength="400"></textarea></div>
@@ -254,7 +251,7 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
   const chips = (id, type, list) => $(id).innerHTML = list.map(v => opt(id, type, v, v)).join('');
   // "Ainda não sei" e "Quero a sua opinião" desmarcam as outras opções do grupo.
   const OPINA = 'Quero a sua opinião', SOLO = [OPINA, 'Ainda não sei'];
-  const cards = (id, list) => $(id).innerHTML = list.map(([v, sp, c = '']) => opt(id, 'checkbox', v, `<span class="sp ${c}" aria-hidden="true">${sp}</span><span class="lb">${v}</span>`)).join('') + opt(id, 'checkbox', OPINA, OPINA, 'all');
+  const cards = (id, list) => $(id).innerHTML = list.map(([v, sp]) => opt(id, 'checkbox', v, `<span class="sp" aria-hidden="true">${sp}</span><span class="lb">${v}</span>`)).join('') + opt(id, 'checkbox', OPINA, OPINA, 'all');
 
   chips('papel', 'radio', ['Dono ou dona', 'Sócio ou sócia', 'Cuido do marketing', 'Outro']);
   chips('via', 'radio', ['Instagram', 'Indicação', 'Google', 'Já conhecia o seu trabalho', 'Outro']);
@@ -292,10 +289,6 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
     ['Escrita à mão', nm('font-family:Sacramento,cursive;font-weight:400', 44)],
     ['Retrô', nm('font-family:Shrikhand,serif;font-weight:400', 32)]
   ]);
-  cards('paleta', [
-    ['Terrosas', '8C4A2F C98A5E E3C7A6 5B4032'], ['Neutras', 'F4F0E8 D9D1C3 A79F92 4A4640'], ['Suaves', 'F3C9CF CFE0D2 F6E3B8 C6D3EC'], ['Vibrantes', 'FF4B2E FFC400 0AA6FF E6249B'],
-    ['Profundas', '4A1026 10233F 123B2C B08B4A'], ['Verdes e naturais', '2F5D3A 7C9A5B C7D3A4 EFE9D3'], ['Azuis e frias', '0E3A5D 2F7FA8 9CCBDA E6F1F3'], ['Preto e branco', '0A0A0B 5C5C5E BDBDBD FFFFFF']
-  ].map(([v, c]) => [v, c.split(' ').map(h => `<i style="background:#${h}"></i>`).join(''), 'pl']));
 
   const samples = () => {
     let n = $('marca').value.trim();
