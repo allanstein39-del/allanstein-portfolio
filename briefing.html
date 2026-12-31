@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Briefing de identidade visual · Allan Stein</title>
-<meta name="description" content="Formulário de briefing para identidade visual. Conte sobre o seu negócio, o seu público e o jeito da sua marca, e envie direto para Allan Stein pelo WhatsApp.">
+<meta name="description" content="Formulário de briefing para identidade visual. Conte sobre o seu negócio, a sua história, o seu público e o visual que imagina, e envie direto para Allan Stein pelo WhatsApp.">
 <link rel="canonical" href="https://allanstein39-del.github.io/allanstein-portfolio/briefing.html">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -14,12 +14,12 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Allan Stein">
 <meta property="og:title" content="Me conta da sua marca · Briefing de identidade visual">
-<meta property="og:description" content="Cinco etapas sobre o seu negócio, o seu público e o jeito da sua marca.">
+<meta property="og:description" content="Sete etapas sobre o seu negócio, a sua história, o seu público e o visual da sua marca.">
 <meta property="og:url" content="https://allanstein39-del.github.io/allanstein-portfolio/briefing.html">
 <meta property="og:image" content="https://allanstein39-del.github.io/allanstein-portfolio/img/allan-16x9-1440.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=VT323&family=Cormorant+Garamond:wght@600&family=Jost:wght@400;600&family=Sacramento&family=Shrikhand&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0A0A0B;--field:#151517;--ink:#ECEAE4;--mut:#B3B1AA;--ln:#74726C;--acid:#A3FF12;--uvf:#7B2CFF;--err:#FF9A8B;--d:"Anton",Impact,sans-serif;--px:"VT323",ui-monospace,monospace}
 *{box-sizing:border-box;min-width:0}
@@ -35,35 +35,66 @@ h1,h2,p,ol,dl,dd,fieldset{margin:0;padding:0;border:0} a{color:inherit} ::select
 .top .bk{font:21px/1 var(--px);text-transform:uppercase} .top .bk:hover{text-decoration:line-through}
 
 main{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,7vw,104px);align-items:start;padding-top:clamp(28px,5vw,64px)!important;padding-bottom:72px!important}
-.intro{position:sticky;top:40px}
+.intro{position:sticky;top:32px}
 h1{font:clamp(54px,6.6vw,96px)/.95 var(--d);text-transform:uppercase}
 h1 span{display:block;color:var(--acid);text-shadow:4px 4px 0 var(--uvf)}
 .lede{margin-top:22px;max-width:400px;color:var(--mut)}
+.intro.off h1{font-size:44px} .intro.off h1 span{text-shadow:3px 3px 0 var(--uvf)} .intro.off .lede{display:none}
+.idx{list-style:none;margin-top:30px;max-width:300px}
+.idx button{display:flex;align-items:center;gap:14px;width:100%;min-height:44px;padding:0;background:none;border:0;border-bottom:1px solid #2B2B2F;color:var(--ink);font:22px/1 var(--px);text-transform:uppercase;text-align:left;cursor:pointer}
+.idx button::before{content:"";flex:none;width:12px;height:12px;border:2px solid var(--ln)}
+.idx .ok::before{background:var(--ink);border-color:var(--ink)}
+.idx [aria-current]{color:var(--acid)} .idx [aria-current]::before{background:var(--acid);border-color:var(--acid);box-shadow:3px 3px 0 var(--uvf)}
+.idx button:disabled{color:#85837D;cursor:default}
+@media (hover:hover){.idx button:not(:disabled):hover{text-decoration:line-through}}
 
 .prog{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 14px;margin-bottom:26px}
 .prog p{font:22px/1 var(--px);text-transform:uppercase;margin-bottom:10px}
-.bar{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.bar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .bar i{height:8px;background:#2B2B2F} .bar i.on{background:var(--acid)}
 
-.step h2{font:clamp(38px,4.6vw,56px)/1 var(--d);text-transform:uppercase;outline:none;margin-bottom:30px}
-.q{margin-bottom:30px}
+.step h2{font:clamp(38px,4.6vw,56px)/1 var(--d);text-transform:uppercase;outline:none}
+.why{margin:12px 0 34px;max-width:480px;color:var(--mut)}
+.q{margin-bottom:36px}
 .q label.t,.q legend{display:block;padding:0;font-weight:700;font-size:18px;line-height:1.35}
-.q small{font-size:15px;font-weight:400;color:var(--mut)}
+.rq{font:19px/1 var(--px);color:var(--acid);white-space:nowrap}
 .h{font-size:15px;line-height:1.45;color:var(--mut);margin-top:4px}
 .in{display:block;width:100%;margin-top:10px;padding:14px 16px;min-height:54px;background:var(--field);color:var(--ink);border:2px solid var(--ln);border-radius:0;font:inherit;font-size:17px;appearance:none}
 textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340px}
 .in:focus{outline:none;border-color:var(--acid);box-shadow:4px 4px 0 var(--uvf)}
-.bad .in,.bad .opt span{border-color:var(--err)}
+.bad .in,.bad .opt>span{border-color:var(--err)}
 .e{color:var(--err);font-size:15px;font-weight:500;margin-top:8px}
 
 .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .opt{position:relative}
 .opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.opt span{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--ln);background:var(--field);font-size:16px;line-height:1.25}
+.opt>span{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--ln);background:var(--field);font-size:16px;line-height:1.25}
 .opt input:checked+span{background:var(--acid);border-color:var(--acid);color:#0A0A0B;font-weight:700}
 .opt input:focus-visible+span{outline:3px solid var(--acid);outline-offset:3px}
 .opt input:disabled{cursor:default} .opt input:disabled+span{color:#85837D;border-color:#3A3A3E}
 @media (hover:hover){.opt input:not(:checked):not(:disabled):hover+span{border-color:var(--ink)}}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.cards.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cards .opt>span{display:block;height:100%;padding:0;transition:box-shadow .12s}
+.cards .sp{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:124px;padding:10px;overflow:hidden;background:#ECEAE4;color:#0A0A0B;font-weight:400}
+.cards .sp svg{flex:none}
+.cards .pl{flex-direction:row;align-items:stretch;gap:0;padding:0;height:92px} .pl i{flex:1}
+.cards .lb{display:block;padding:10px 12px 11px;font-size:15px;line-height:1.25}
+.cards .opt input:checked+span{box-shadow:5px 5px 0 var(--uvf)}
+.cards .opt input:disabled+span .sp{opacity:.4}
+.cards .all{grid-column:1/-1} .cards .all>span{display:flex;height:auto;padding:8px 16px}
+.nm{display:block;width:100%;text-align:center;line-height:1.08;font-weight:600;font-family:Jost,sans-serif}
+.nm mark{background:linear-gradient(#0A0A0B,#0A0A0B) 0 55%/100% 74% no-repeat;color:#ECEAE4;padding:0 .16em;margin-right:.06em}
+.mono{font:600 74px/1 "Cormorant Garamond",serif;letter-spacing:-.09em;padding-right:.09em}
+
+.ax{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;font-size:16px} .ax>b{font-weight:500} .ax>b+b{text-align:right}
+.ax div{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.ax div::before{content:"";position:absolute;left:10%;right:10%;top:23px;height:2px;background:var(--ln)}
+.ax .opt>span{justify-content:center;min-height:48px;padding:0;border:0;background:none}
+.ax .opt>span::before{content:"";width:20px;height:20px;border:2px solid var(--ln);background:var(--field)}
+.ax .opt input:checked+span{background:none} .ax .opt input:checked+span::before{width:28px;height:28px;background:var(--acid);border-color:var(--acid);box-shadow:4px 4px 0 var(--uvf)}
+@media (hover:hover){.ax .opt input:not(:checked):hover+span::before{border-color:var(--ink)}}
 
 .nav{display:flex;gap:12px;margin-top:38px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 26px;border:2px solid var(--acid);background:var(--acid);color:#0A0A0B;font:24px/1 var(--d);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;text-align:center;cursor:pointer;border-radius:0}
@@ -75,16 +106,25 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
 .rs header{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .rs h3{margin:0;font:26px/1.1 var(--d);text-transform:uppercase}
 .rs dt{font-size:15px;color:var(--mut);margin-top:10px} .rs dd{white-space:pre-wrap;overflow-wrap:anywhere}
-.how{margin-bottom:26px;color:var(--mut)}
+.how{margin:12px 0 26px;color:var(--mut)}
 .after{margin-top:26px;padding:18px;border:2px solid var(--acid)}
 .after b{display:block;margin-bottom:4px}
+.ex{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px}
 .fine{margin-top:34px;font-size:15px;color:var(--mut)} .fine .lk{margin:-10px 0;font-size:15px}
 
+@media (min-width:861px){.bar{display:none} .prog{position:static;padding:0;margin-bottom:14px}}
 @media (max-width:860px){
+  .idx{display:none} .cards,.cards.c4{grid-template-columns:repeat(2,minmax(0,1fr))}
   main{display:block;padding-top:14px!important}
   .intro{position:static;margin-bottom:26px} .intro.off{display:none}
   h1{font-size:clamp(46px,15vw,88px)} .lede{margin-top:16px}
   .btn.s{padding:10px 18px}
+}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--ink:#000;--mut:#555;--ln:#999}
+  .top .bk,.intro,.prog,.nav,.ex,.after,.fine,.how,.rs .lk{display:none!important}
+  .wrap{padding:0!important;max-width:none} .step h2{font-size:0} .step h2::before{content:"Briefing de identidade visual";font-size:40px} #rev{margin-top:20px}
+  main{display:block;padding:0!important} .rs dt{break-after:avoid} .rs dd{orphans:3;widows:3} .rs header{break-after:avoid}
 }
 </style>
 </head>
@@ -94,57 +134,97 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
 <main class="wrap">
   <div class="intro" id="intro">
     <h1>Me conta <span>da sua marca</span></h1>
-    <p class="lede">São cinco etapas, e só seis perguntas são obrigatórias. Escreva do seu jeito: não existe resposta errada.</p>
+    <p class="lede">São sete etapas, e só seis respostas são obrigatórias. Pule o que não souber. Dá para parar e continuar depois, neste mesmo aparelho.</p>
+    <ol class="idx" id="idx"></ol>
   </div>
 
   <div>
     <noscript><p>Este formulário precisa de JavaScript. Se preferir, <a href="https://wa.me/5516997671947">fale direto pelo WhatsApp (16) 99767-1947</a>.</p></noscript>
     <form id="f" novalidate hidden>
-      <div class="prog"><p id="pt" aria-live="polite"></p><div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="prog"><p id="pt" aria-live="polite"></p><div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 
       <section class="step" data-t="Você">
         <h2 tabindex="-1">Quem é você</h2>
-        <div class="q"><label class="t" for="nome">Seu nome</label><input class="in" id="nome" name="nome" data-l="Nome" required maxlength="80" autocomplete="name" autocapitalize="words" enterkeyhint="next" data-e="Escreva o seu nome."></div>
-        <div class="q"><label class="t" for="email">Seu e-mail</label><input class="in" id="email" name="email" data-l="E-mail" type="email" required maxlength="120" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-e="Escreva um e-mail válido, como nome@exemplo.com."></div>
+        <p class="why">Para eu saber com quem estou falando.</p>
+        <div class="q"><label class="t" for="nome">Seu nome <em class="rq">obrigatório</em></label><input class="in" id="nome" name="nome" data-l="Nome" required data-e="Escreva o seu nome." maxlength="80" autocomplete="name" autocapitalize="words" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="email">Seu e-mail <em class="rq">obrigatório</em></label><input class="in" id="email" name="email" data-l="E-mail" required data-e="Escreva um e-mail válido, como nome@exemplo.com." maxlength="120" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="cidade">Cidade e estado</label><input class="in" id="cidade" name="cidade" data-l="Cidade" maxlength="80" enterkeyhint="next"></div>
+        <fieldset class="q"><legend>Qual é o seu papel no negócio?</legend><div class="opts" id="papel" data-l="Papel no negócio" data-n="papel"></div></fieldset>
+        <fieldset class="q"><legend>Como você chegou até mim?</legend><div class="opts" id="via" data-l="Como chegou" data-n="via"></div></fieldset>
       </section>
 
       <section class="step" data-t="O negócio" hidden>
         <h2 tabindex="-1">O negócio</h2>
-        <div class="q"><label class="t" for="marca">Nome da marca</label><p class="h" id="marca-h">Escreva como deve aparecer no logotipo.</p><input class="in" id="marca" name="marca" data-l="Marca" required maxlength="80" autocomplete="organization" enterkeyhint="next" data-e="Escreva o nome da marca. Se ainda não decidiu, conte isso aqui."></div>
-        <div class="q"><label class="t" for="faz">O que o seu negócio faz?</label><p class="h" id="faz-h">Explique como explicaria para um amigo.</p><textarea class="in" id="faz" name="faz" data-l="O que faz" required maxlength="400" data-e="Conte em uma ou duas frases o que o negócio faz."></textarea></div>
-        <fieldset class="q"><legend>Em que momento a marca está?</legend><div class="opts" data-l="Momento" data-n="momento" data-req data-e="Escolha uma das duas opções.">
+        <p class="why">O básico, explicado como você explicaria para um amigo.</p>
+        <div class="q"><label class="t" for="marca">Nome da marca <em class="rq">obrigatório</em></label><p class="h" id="marca-h">Escreva como deve aparecer no logotipo.</p><input class="in" id="marca" name="marca" data-l="Marca" required data-e="Escreva o nome da marca. Se ainda não decidiu, conte isso aqui." maxlength="80" autocomplete="organization" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="frase">Alguma frase acompanha o nome?</label><p class="h" id="frase-h">Um slogan, a especialidade ou a cidade. Se não tiver, deixe em branco.</p><input class="in" id="frase" name="frase" data-l="Frase que acompanha" maxlength="120" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="faz">O que o seu negócio faz? <em class="rq">obrigatório</em></label><textarea class="in" id="faz" name="faz" data-l="O que faz" required data-e="Conte em uma ou duas frases o que o negócio faz." maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="vende">O que você quer vender mais?</label><p class="h" id="vende-h">O produto ou serviço que merece ser lembrado primeiro.</p><textarea class="in" id="vende" name="vende" data-l="Quer vender mais" maxlength="400"></textarea></div>
+        <fieldset class="q"><legend>Há quanto tempo o negócio existe?</legend><div class="opts" id="tempo" data-l="Tempo de negócio" data-n="tempo"></div></fieldset>
+        <div class="q"><label class="t" for="link">Instagram ou site</label><input class="in" id="link" name="link" data-l="Instagram ou site" maxlength="120" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="@suamarca" enterkeyhint="next"></div>
+      </section>
+
+      <section class="step" data-t="A história" hidden>
+        <h2 tabindex="-1">A história</h2>
+        <p class="why">É daqui que costuma sair a ideia por trás do desenho. Detalhes pequenos ajudam.</p>
+        <fieldset class="q"><legend>Em que momento a marca está? <em class="rq">obrigatório</em></legend><div class="opts" data-l="Momento" data-n="momento" data-req data-e="Escolha uma das duas opções.">
           <label class="opt"><input type="radio" name="momento" value="Marca nova"><span>É uma marca nova</span></label>
           <label class="opt"><input type="radio" name="momento" value="Redesign"><span>Já existe e quero redesenhar</span></label></div></fieldset>
-        <div class="q" id="qatual" hidden><label class="t" for="atual">O que funciona e o que incomoda na marca atual? <small>(opcional)</small></label><textarea class="in" id="atual" name="atual" data-l="Marca atual" maxlength="400"></textarea></div>
-        <div class="q"><label class="t" for="link">Instagram ou site <small>(opcional)</small></label><input class="in" id="link" name="link" data-l="Instagram ou site" maxlength="120" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" placeholder="@suamarca"></div>
+        <div class="q red" hidden><label class="t" for="atual">O que funciona e o que incomoda na marca atual?</label><textarea class="in" id="atual" name="atual" data-l="Marca atual" maxlength="400"></textarea></div>
+        <div class="q red" hidden><label class="t" for="manter">O que não pode mudar de jeito nenhum?</label><p class="h" id="manter-h">Uma cor, um símbolo, uma letra que os clientes já reconhecem.</p><textarea class="in" id="manter" name="manter" data-l="Não pode mudar" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="agora">Por que cuidar da marca agora?</label><p class="h" id="agora-h">O que aconteceu para você decidir fazer isso neste momento.</p><textarea class="in" id="agora" name="agora" data-l="Por que agora" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="origem">Como o negócio nasceu?</label><textarea class="in" id="origem" name="origem" data-l="Como nasceu" maxlength="600"></textarea></div>
+        <div class="q"><label class="t" for="significado">De onde veio o nome?</label><textarea class="in" id="significado" name="significado" data-l="Origem do nome" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="futuro">Onde você quer que a marca esteja daqui a cinco anos?</label><textarea class="in" id="futuro" name="futuro" data-l="Em cinco anos" maxlength="400"></textarea></div>
       </section>
 
       <section class="step" data-t="O público" hidden>
         <h2 tabindex="-1">O público</h2>
-        <div class="q"><label class="t" for="cliente">Quem é o seu cliente ideal?</label><p class="h" id="cliente-h">Idade, estilo de vida, o que essa pessoa procura quando chega até você.</p><textarea class="in" id="cliente" name="cliente" data-l="Cliente ideal" required maxlength="400" data-e="Descreva quem você quer atender."></textarea></div>
-        <div class="q"><label class="t" for="dif">Por que escolhem você, e não outro? <small>(opcional)</small></label><textarea class="in" id="dif" name="dif" data-l="Diferencial" maxlength="400"></textarea></div>
-        <div class="q"><label class="t" for="conc">Quem são os seus concorrentes? <small>(opcional)</small></label><p class="h" id="conc-h">Dois ou três nomes, ou os @ do Instagram.</p><textarea class="in" id="conc" name="conc" data-l="Concorrentes" maxlength="300"></textarea></div>
+        <p class="why">A marca é sua, mas quem precisa reconhecer é o seu cliente.</p>
+        <div class="q"><label class="t" for="cliente">Quem é o seu cliente ideal? <em class="rq">obrigatório</em></label><p class="h" id="cliente-h">Idade, estilo de vida, o que essa pessoa procura quando chega até você.</p><textarea class="in" id="cliente" name="cliente" data-l="Cliente ideal" required data-e="Descreva quem você quer atender." maxlength="400"></textarea></div>
+        <fieldset class="q"><legend>Como as pessoas chegam até você?</legend><p class="h">Marque quantos quiser.</p><div class="opts" id="chegam" data-l="Como os clientes chegam" data-n="chegam"></div></fieldset>
+        <div class="q"><label class="t" for="dif">Por que escolhem você, e não outro?</label><textarea class="in" id="dif" name="dif" data-l="Diferencial" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="conc">Quem são os seus concorrentes?</label><p class="h" id="conc-h">Dois ou três nomes ou @, e o que você acha do visual de cada um.</p><textarea class="in" id="conc" name="conc" data-l="Concorrentes" maxlength="400"></textarea></div>
+        <fieldset class="q"><legend>Perto deles, o seu preço é…</legend><div class="opts" id="preco" data-l="Preço perto dos concorrentes" data-n="preco"></div></fieldset>
       </section>
 
-      <section class="step" data-t="O jeito da marca" hidden>
+      <section class="step" data-t="O jeito" hidden>
         <h2 tabindex="-1">O jeito da marca</h2>
-        <fieldset class="q"><legend>Se a marca fosse uma pessoa, como ela seria? <small>(opcional)</small></legend><p class="h" id="cnt" aria-live="polite">Escolha até três.</p><div class="opts" id="pal" data-l="Personalidade" data-n="pal"></div></fieldset>
-        <div class="q"><label class="t" for="nao">O que ela não pode parecer de jeito nenhum? <small>(opcional)</small></label><textarea class="in" id="nao" name="nao" data-l="Não pode parecer" maxlength="300"></textarea></div>
-        <div class="q"><label class="t" for="refs">Quais marcas você admira, e por quê? <small>(opcional)</small></label><p class="h" id="refs-h">Podem ser de qualquer área. O porquê ajuda mais do que o nome.</p><textarea class="in" id="refs" name="refs" data-l="Marcas que admira" maxlength="400"></textarea></div>
-        <div class="q"><label class="t" for="cores">Cores que você quer ver e cores que quer evitar <small>(opcional)</small></label><textarea class="in" id="cores" name="cores" data-l="Cores" maxlength="300"></textarea></div>
+        <p class="why">Imagine que a marca é uma pessoa entrando pela porta.</p>
+        <fieldset class="q"><legend>Como ela é?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts" id="pal" data-l="Personalidade" data-n="pal" data-max="3"></div></fieldset>
+        <fieldset class="q"><legend>Para que lado ela puxa?</legend><p class="h">O quadrado do meio é o equilíbrio entre os dois.</p><div id="eixos" data-l="Para que lado puxa"></div></fieldset>
+        <div class="q"><label class="t" for="sentir">O que alguém precisa sentir ao ver a sua marca?</label><textarea class="in" id="sentir" name="sentir" data-l="Precisa transmitir" maxlength="300"></textarea></div>
+        <div class="q"><label class="t" for="nao">O que ela não pode parecer de jeito nenhum?</label><textarea class="in" id="nao" name="nao" data-l="Não pode parecer" maxlength="300"></textarea></div>
+      </section>
+
+      <section class="step" data-t="O visual" hidden>
+        <h2 tabindex="-1">O visual</h2>
+        <p class="why">Escolha pelo gosto, sem pensar muito. São direções de conversa, não o desenho final.</p>
+        <fieldset class="q"><legend>Que tipo de logotipo combina com você?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards" id="tipo" data-l="Tipo de logotipo" data-n="tipo" data-max="2"></div></fieldset>
+        <fieldset class="q"><legend>E que jeito de letra?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards" id="letra" data-l="Letra" data-n="letra" data-max="2"></div></fieldset>
+        <fieldset class="q"><legend>Que família de cores?</legend><p class="h" aria-live=polite data-cnt></p><div class="opts cards c4" id="paleta" data-l="Família de cores" data-n="paleta" data-max="2"></div></fieldset>
+        <div class="q"><label class="t" for="cores">Alguma cor que você faz questão, ou que quer evitar?</label><textarea class="in" id="cores" name="cores" data-l="Cores" maxlength="300"></textarea></div>
+        <div class="q"><label class="t" for="ideia">Já imagina algum símbolo ou desenho?</label><p class="h" id="ideia-h">Pode ser um objeto, um lugar, uma história de família.</p><textarea class="in" id="ideia" name="ideia" data-l="Símbolo que imagina" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="refs">Quais marcas você admira, e por quê?</label><p class="h" id="refs-h">Podem ser de qualquer área. O porquê ajuda mais do que o nome.</p><textarea class="in" id="refs" name="refs" data-l="Marcas que admira" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="pasta">Tem uma pasta de referências?</label><p class="h" id="pasta-h">Cole o link do Pinterest, do Drive ou de um post.</p><input class="in" id="pasta" name="pasta" data-l="Pasta de referências" maxlength="300" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next"></div>
       </section>
 
       <section class="step" data-t="O projeto" hidden>
         <h2 tabindex="-1">O projeto</h2>
-        <fieldset class="q"><legend>Onde a marca vai aparecer? <small>(opcional)</small></legend><p class="h">Marque quantos quiser.</p><div class="opts" id="onde" data-l="Onde vai aparecer" data-n="onde"></div></fieldset>
-        <fieldset class="q"><legend>Para quando você precisa? <small>(opcional)</small></legend><div class="opts" id="prazo" data-l="Prazo" data-n="prazo"></div></fieldset>
-        <div class="q"><label class="t" for="inv">Quanto pretende investir? <small>(opcional)</small></label><p class="h" id="inv-h">Pode ser uma faixa. Ajuda a montar uma proposta do tamanho certo.</p><input class="in" id="inv" name="inv" data-l="Investimento" maxlength="80" enterkeyhint="next"></div>
-        <div class="q"><label class="t" for="dec">Quem mais participa da aprovação? <small>(opcional)</small></label><input class="in" id="dec" name="dec" data-l="Quem aprova junto" maxlength="120" placeholder="Sócio, família, só eu" enterkeyhint="done"></div>
+        <p class="why">Para eu montar uma proposta do tamanho certo.</p>
+        <fieldset class="q"><legend>Onde a marca vai aparecer?</legend><p class="h">Marque quantos quiser.</p><div class="opts" id="onde" data-l="Onde vai aparecer" data-n="onde"></div></fieldset>
+        <div class="q"><label class="t" for="primeiro">O que precisa ficar pronto primeiro?</label><input class="in" id="primeiro" name="primeiro" data-l="Pronto primeiro" maxlength="160" enterkeyhint="next"></div>
+        <fieldset class="q"><legend>Para quando você precisa?</legend><div class="opts" id="prazo" data-l="Prazo" data-n="prazo"></div></fieldset>
+        <div class="q"><label class="t" for="data">Tem alguma data importante no caminho?</label><p class="h" id="data-h">Inauguração, evento, lançamento.</p><input class="in" id="data" name="data" data-l="Data importante" maxlength="120" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="inv">Quanto pretende investir?</label><p class="h" id="inv-h">Pode ser uma faixa.</p><input class="in" id="inv" name="inv" data-l="Investimento" maxlength="80" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="dec">Quem mais participa da aprovação?</label><input class="in" id="dec" name="dec" data-l="Quem aprova junto" maxlength="120" placeholder="Sócio, família, só eu" enterkeyhint="next"></div>
+        <div class="q"><label class="t" for="exp">Já trabalhou com um designer? Como foi?</label><textarea class="in" id="exp" name="exp" data-l="Experiência com designer" maxlength="400"></textarea></div>
+        <div class="q"><label class="t" for="mais">Faltou alguma coisa?</label><textarea class="in" id="mais" name="mais" data-l="Mais" maxlength="400"></textarea></div>
       </section>
 
       <section class="step" data-t="Revisão" hidden>
         <h2 tabindex="-1">Confira e envie</h2>
-        <p class="how">O botão abre o WhatsApp com tudo já escrito. Lá, é só tocar em enviar.</p>
+        <p class="how" id="how"></p>
         <div id="rev"></div>
       </section>
 
@@ -153,6 +233,7 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
         <button class="btn p" type="submit" id="nx">Continuar</button>
         <a class="btn p" id="wa" target="_blank" rel="noopener" hidden>Enviar no WhatsApp</a>
       </div>
+      <div class="ex" id="ex" hidden><button class="lk" type="button" id="cp">Copiar respostas</button><button class="lk" type="button" id="pdf">Salvar em PDF</button></div>
       <div class="after" id="after" role="status" hidden></div>
       <p class="fine" id="fine" hidden>O rascunho fica guardado só neste aparelho. <button class="lk" type="button" id="cl">Apagar tudo</button></p>
     </form>
@@ -163,21 +244,83 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
 {
   // Número que recebe as respostas (país + DDD + número, só dígitos).
   const WHATSAPP = '5516997671947';
-  const KEY = 'briefing-allanstein', MAXP = 3;
+  const KEY = 'briefing-allanstein';
+  // Acima disso (em caracteres já codificados), o link do WhatsApp pode falhar: a pessoa cola em vez de receber pronto.
+  const MAXURL = 6000;
   const $ = id => document.getElementById(id);
   const f = $('f'), steps = [...f.querySelectorAll('.step')], LAST = steps.length - 1;
 
-  const chips = (id, type, list) => $(id).innerHTML = list.map(v => `<label class="opt"><input type="${type}" name="${id}" value="${v}"><span>${v}</span></label>`).join('');
+  const opt = (id, type, v, inner, c = '') => `<label class="opt ${c}"><input type="${type}" name="${id}" value="${v}"><span>${inner}</span></label>`;
+  const chips = (id, type, list) => $(id).innerHTML = list.map(v => opt(id, type, v, v)).join('');
+  // "Ainda não sei" e "Quero a sua opinião" desmarcam as outras opções do grupo.
+  const OPINA = 'Quero a sua opinião', SOLO = [OPINA, 'Ainda não sei'];
+  const cards = (id, list) => $(id).innerHTML = list.map(([v, sp, c = '']) => opt(id, 'checkbox', v, `<span class="sp ${c}" aria-hidden="true">${sp}</span><span class="lb">${v}</span>`)).join('') + opt(id, 'checkbox', OPINA, OPINA, 'all');
+
+  chips('papel', 'radio', ['Dono ou dona', 'Sócio ou sócia', 'Cuido do marketing', 'Outro']);
+  chips('via', 'radio', ['Instagram', 'Indicação', 'Google', 'Já conhecia o seu trabalho', 'Outro']);
+  chips('tempo', 'radio', ['Ainda vai abrir', 'Menos de 1 ano', 'De 1 a 5 anos', 'Mais de 5 anos']);
+  chips('chegam', 'checkbox', ['Indicação', 'Instagram', 'Google', 'Passando na frente', 'Eventos e feiras', 'Anúncios', 'Ainda não sei']);
+  chips('preco', 'radio', ['Mais baixo', 'Parecido', 'Mais alto', 'Bem mais alto']);
   chips('pal', 'checkbox', ['Acolhedora', 'Sofisticada', 'Ousada', 'Tradicional', 'Moderna', 'Discreta', 'Divertida', 'Natural', 'Precisa', 'Artesanal', 'Jovem', 'Popular']);
   chips('onde', 'checkbox', ['Redes sociais', 'Site', 'Fachada', 'Cartão e papelaria', 'Uniforme', 'Embalagem', 'Veículo', 'Cardápio', 'Ainda não sei']);
   chips('prazo', 'radio', ['O quanto antes', 'Em 1 a 2 meses', 'Em 3 meses ou mais', 'Sem data definida']);
+
+  const EIXOS = [['Clássica', 'Contemporânea'], ['Discreta', 'Chamativa'], ['Séria', 'Bem-humorada'], ['Delicada', 'Forte'], ['Para todos', 'Exclusiva']];
+  $('eixos').dataset.n = EIXOS.map((_, i) => 'ax' + i).join(' ');
+  $('eixos').innerHTML = EIXOS.map(([a, b], i) => {
+    const x = a.toLowerCase(), y = b.toLowerCase();
+    return `<div class="ax" role="radiogroup" aria-label="${a} ou ${y}"><b aria-hidden="true">${a}</b><b aria-hidden="true">${b}</b><div>` +
+      [`Muito mais ${x} que ${y}`, `Mais ${x} que ${y}`, `Entre ${x} e ${y}`, `Mais ${y} que ${x}`, `Muito mais ${y} que ${x}`]
+        .map(v => `<label class="opt"><input type="radio" name="ax${i}" value="${v}" aria-label="${v}"><span></span></label>`).join('') + '</div></div>';
+  }).join('');
+
+  // ---- amostras desenhadas com o nome da marca
+  const nm = (css = '', fs = 30) => `<span class="nm" data-fs="${fs}" style="${css}"></span>`;
+  cards('tipo', [
+    ['Só o nome', nm('letter-spacing:-.02em', 34)],
+    ['Nome com um detalhe', nm('letter-spacing:-.02em', 34).replace('class="nm"', 'class="nm dt"')],
+    ['Iniciais', '<span class="mono"></span>'],
+    ['Símbolo e nome', '<svg width="46" height="46" viewBox="0 0 40 40"><path d="M0 0h20v20A20 20 0 0 1 0 0zM40 0v20H20A20 20 0 0 1 40 0zM40 40H20V20a20 20 0 0 1 20 20zM0 40V20h20A20 20 0 0 1 0 40z"/></svg>' + nm('', 20)],
+    ['Selo', '<svg id="selo" width="108" height="108" viewBox="0 0 120 120"><g fill="none" stroke="#0A0A0B"><circle cx="60" cy="60" r="57" stroke-width="3"/><circle cx="60" cy="60" r="32" stroke-width="1.5"/></g><path id="arco" d="M20.5 60a39.5 39.5 0 0 1 79 0" fill="none"/><text text-anchor="middle" font-family="Jost" font-weight="600"><textPath href="#arco" startOffset="50%"></textPath></text><text class="c" x="60" y="73" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="40"></text><path d="M60 98l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" transform="translate(0 -2)"/></svg>'],
+    ['Ilustração', '<svg width="66" height="66" viewBox="0 0 66 66" fill="none" stroke="#0A0A0B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="33" cy="33" r="16"/><path d="M33 4v7M33 55v7M4 33h7M55 33h7M12.5 12.5l5 5M48.5 48.5l5 5M53.5 12.5l-5 5M17.5 48.5l-5 5M27 30v1.500M39 30v1.500M26.500 37q6.500 6.500 13 0"/></svg>' + nm('', 17)]
+  ]);
+  cards('letra', [
+    ['Clássica com serifa', nm('font-family:Cormorant Garamond,serif', 38)],
+    ['Limpa sem serifa', nm('', 32)],
+    ['Leve e espaçada', nm('font-weight:400;text-transform:uppercase;letter-spacing:.26em;text-indent:.26em', 21)],
+    ['Alta e forte', nm('font-family:var(--d);font-weight:400;text-transform:uppercase', 40)],
+    ['Escrita à mão', nm('font-family:Sacramento,cursive;font-weight:400', 44)],
+    ['Retrô', nm('font-family:Shrikhand,serif;font-weight:400', 32)]
+  ]);
+  cards('paleta', [
+    ['Terrosas', '8C4A2F C98A5E E3C7A6 5B4032'], ['Neutras', 'F4F0E8 D9D1C3 A79F92 4A4640'], ['Suaves', 'F3C9CF CFE0D2 F6E3B8 C6D3EC'], ['Vibrantes', 'FF4B2E FFC400 0AA6FF E6249B'],
+    ['Profundas', '4A1026 10233F 123B2C B08B4A'], ['Verdes e naturais', '2F5D3A 7C9A5B C7D3A4 EFE9D3'], ['Azuis e frias', '0E3A5D 2F7FA8 9CCBDA E6F1F3'], ['Preto e branco', '0A0A0B 5C5C5E BDBDBD FFFFFF']
+  ].map(([v, c]) => [v, c.split(' ').map(h => `<i style="background:#${h}"></i>`).join(''), 'pl']));
+
+  const samples = () => {
+    let n = $('marca').value.trim();
+    // Sem nome definido (ou com uma explicação no lugar do nome), a amostra usa um texto neutro.
+    if (!n || n.length > 28 || /\bn[ãa]o\s+(sei|decidi|defini|tenho|escolhi)/i.test(n)) n = 'Sua marca';
+    const w = n.split(/\s+/).filter(x => !/^(d[aeo]s?|e|&|a|o)$/i.test(x)), i1 = [...(w[0] || n)][0].toUpperCase();
+    f.querySelectorAll('.nm').forEach(el => {
+      el.textContent = n;
+      if (el.classList.contains('dt')) { const c = [...n], m = document.createElement('mark'); m.textContent = c.shift(); el.replaceChildren(m, c.join('')); }
+      // Diminui a letra até o nome caber na amostra.
+      if (el.offsetParent) for (let fs = +el.dataset.fs, sp = el.parentNode; el.style.fontSize = fs + 'px', fs > 9 && (el.scrollWidth > el.clientWidth || sp.scrollHeight > sp.clientHeight); fs--);
+    });
+    f.querySelector('.mono').textContent = i1 + (w[1] ? [...w[1]][0].toUpperCase() : '');
+    const t = $('selo').querySelector('textPath'), len = [...n].length;
+    t.textContent = n.toUpperCase(); t.parentNode.setAttribute('font-size', Math.min(14, 158 / len)); t.parentNode.setAttribute('dy', 0);
+    $('selo').querySelector('.c').textContent = i1;
+  };
+
   f.querySelectorAll('.h[id$="-h"]').forEach(h => $(h.id.slice(0, -2)).setAttribute('aria-describedby', h.id));
 
-  let cur = 0;
-  const vals = n => new FormData(f).getAll(n).map(v => v.trim()).filter(Boolean);
+  let cur = 0, reach = 0, editing = false;
+  const vals = n => { const d = new FormData(f); return n.split(' ').flatMap(k => d.getAll(k)).map(v => v.trim()).filter(Boolean); };
   // Lista as respostas de uma etapa: [[rótulo, texto], ...]
   const answers = st => [...st.querySelectorAll('[data-l]')].filter(el => !el.closest('.q').hidden)
-    .map(el => [el.dataset.l, vals(el.dataset.n || el.name).join(', ')]).filter(a => a[1]);
+    .map(el => [el.dataset.l, vals(el.dataset.n || el.name).join(el.id === 'eixos' ? '; ' : ', ')]).filter(a => a[1]);
 
   const message = () => '*Briefing de identidade visual*\n\n' + steps.slice(0, LAST).map(st => {
     const a = answers(st);
@@ -188,21 +331,27 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
   const save = () => {
     const d = {}; for (const [k, v] of new FormData(f)) if (v.trim()) (d[k] ||= []).push(v);
     const any = Object.keys(d).length > 0; $('fine').hidden = !any;
+    d._ = [cur, reach];
     try { any ? localStorage.setItem(KEY, JSON.stringify(d)) : localStorage.removeItem(KEY); } catch (e) {}
   };
   const load = () => {
     let d; try { d = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+    if (Array.isArray(d?._)) [cur, reach] = d._.map(n => Math.min(Math.max(+n || 0, 0), LAST));
     if (d) for (const el of f.elements) if (Array.isArray(d[el.name])) {
       if (el.type === 'radio' || el.type === 'checkbox') el.checked = d[el.name].includes(el.value); else el.value = d[el.name][0];
     }
   };
 
   const sync = () => {
-    $('qatual').hidden = vals('momento')[0] !== 'Redesign';
-    const p = [...f.querySelectorAll('[name=pal]')], n = p.filter(c => c.checked).length;
-    p.forEach(c => c.disabled = !c.checked && n >= MAXP);
-    const t = n ? `${n} de ${MAXP} escolhidas.` : 'Escolha até três.';
-    if ($('cnt').textContent !== t) $('cnt').textContent = t;
+    const red = vals('momento')[0] === 'Redesign';
+    f.querySelectorAll('.red').forEach(q => q.hidden = !red);
+    f.querySelectorAll('[data-max]').forEach(g => {
+      const p = [...g.querySelectorAll('input')], c = p.filter(x => x.checked), max = +g.dataset.max;
+      const solo = c.some(x => SOLO.includes(x.value)), n = solo ? 0 : c.length;
+      p.forEach(x => x.disabled = !x.checked && n >= max && !SOLO.includes(x.value));
+      const t = n ? `Você escolheu ${n} de ${max}.` : `Escolha até ${max === 3 ? 'três' : 'duas'}.`, h = g.closest('.q').querySelector('[data-cnt]');
+      if (h.textContent !== t) h.textContent = t;
+    });
   };
 
   // ---- validação
@@ -230,13 +379,14 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
   };
 
   // ---- telas
+  let long = false;
   const review = () => {
     const box = $('rev'); box.textContent = '';
     steps.slice(0, LAST).forEach((st, i) => {
       const s = document.createElement('div'); s.className = 'rs';
       s.innerHTML = '<header><h3></h3><button class="lk" type="button">Editar</button></header><dl></dl>';
       s.querySelector('h3').textContent = st.dataset.t;
-      const b = s.querySelector('button'); b.setAttribute('aria-label', 'Editar ' + st.dataset.t); b.onclick = () => go(i);
+      const b = s.querySelector('button'); b.setAttribute('aria-label', 'Editar ' + st.dataset.t); b.onclick = () => { editing = true; go(i); };
       const a = answers(st), dl = s.querySelector('dl');
       (a.length ? a : [['Sem respostas nesta etapa', '']]).forEach(([l, v]) => {
         const dt = document.createElement('dt'); dt.textContent = l; dl.append(dt);
@@ -244,58 +394,91 @@ textarea.in{min-height:112px;resize:vertical;field-sizing:content;max-height:340
       });
       box.append(s);
     });
-    $('wa').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}`;
+    const t = encodeURIComponent(message()); long = t.length > MAXURL;
+    $('wa').href = `https://wa.me/${WHATSAPP}?text=${long ? encodeURIComponent(`Oi, Allan! Preenchi o briefing da marca ${vals('marca')[0]}. Vou colar as respostas aqui embaixo.`) : t}`;
+    $('wa').textContent = long ? 'Copiar e abrir o WhatsApp' : 'Enviar no WhatsApp';
+    $('how').textContent = long ? 'O botão copia as suas respostas e abre o WhatsApp. Lá, cole na conversa e toque em enviar.' : 'O botão abre o WhatsApp com tudo já escrito. Lá, é só tocar em enviar.';
+    $('cp').textContent = 'Copiar respostas';
   };
   const show = (i, focus) => {
-    cur = i;
+    cur = i; reach = Math.max(reach, i); if (i === LAST) editing = false;
     steps.forEach((s, k) => s.hidden = k !== i);
     f.querySelectorAll('.bar i').forEach((b, k) => b.classList.toggle('on', k <= i));
+    $('idx').querySelectorAll('button').forEach((b, k) => {
+      b.disabled = k > reach; b.classList.toggle('ok', k < reach && k !== i);
+      k === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current');
+    });
     $('pt').textContent = i === LAST ? 'Tudo pronto' : `Etapa ${i + 1} de ${LAST}`;
     $('intro').classList.toggle('off', i > 0);
-    $('bk').hidden = i === 0; $('nx').hidden = i === LAST; $('wa').hidden = i !== LAST; $('after').hidden = true;
-    $('nx').textContent = i === LAST - 1 ? 'Revisar' : 'Continuar';
+    $('bk').hidden = i === 0; $('nx').hidden = i === LAST; $('wa').hidden = i !== LAST; $('ex').hidden = i !== LAST; $('after').hidden = true;
+    $('nx').textContent = editing ? 'Voltar à revisão' : i === LAST - 1 ? 'Revisar' : 'Continuar';
     if (i === LAST) review();
+    samples(); save();
     if (focus) { scrollTo(0, 0); steps[i].querySelector('h2').focus({ preventScroll: true }); }
   };
   // Cada etapa entra no histórico, para o "voltar" do celular voltar uma etapa.
   const go = i => { history.pushState({ s: i }, ''); show(i, true); };
 
-  f.addEventListener('submit', ev => {
-    ev.preventDefault();
-    if (cur === LAST) return;
-    const bad = check(cur);
-    if (bad) { bad.focus({ preventScroll: true }); bad.closest('.q').scrollIntoView({ block: 'center' }); return; }
-    // Etapas anteriores podem ter sido esvaziadas numa edição.
-    for (let k = 0; k < cur; k++) { const b = check(k); if (b) { go(k); b.focus(); return; } }
-    go(cur + 1);
-  });
+  // Só avança se as obrigatórias das etapas anteriores estiverem respondidas; senão, leva até a que falta.
+  const adv = i => {
+    for (let k = 0; k < i; k++) {
+      const bad = check(k);
+      if (!bad) continue;
+      if (k !== cur) go(k);
+      bad.focus({ preventScroll: true }); bad.closest('.q').scrollIntoView({ block: 'center' });
+      return;
+    }
+    go(i);
+  };
+  f.addEventListener('submit', ev => { ev.preventDefault(); if (cur < LAST) adv(editing ? LAST : cur + 1); });
   $('bk').onclick = () => go(cur - 1);
+  steps.forEach((st, i) => {
+    const li = document.createElement('li'), b = document.createElement('button');
+    b.type = 'button'; b.textContent = st.dataset.t; b.onclick = () => { if (i !== cur) i > cur ? adv(i) : go(i); };
+    li.append(b); $('idx').append(li);
+  });
   addEventListener('popstate', ev => show(ev.state?.s ?? 0, true));
 
   f.addEventListener('input', ev => {
+    const t = ev.target;
+    if (t.type === 'checkbox' && t.checked) {
+      const s = SOLO.includes(t.value);
+      t.closest('.opts').querySelectorAll('input').forEach(x => { if (x !== t && (s || SOLO.includes(x.value))) x.checked = false; });
+    }
     sync(); save();
     const el = ev.target.closest('.opts') || ev.target;
     if (el.closest('.q')?.classList.contains('bad') && ok(el)) setErr(el, '');
   });
 
   const copy = async () => {
-    const t = message();
-    try { await navigator.clipboard.writeText(t); }
-    catch (e) { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); }
+    const t = message(), a = document.createElement('textarea');
+    // Primeiro o jeito imediato: o moderno pode ser interrompido quando o WhatsApp abre.
+    a.value = t; a.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(a); a.select(); a.setSelectionRange(0, t.length);
+    let done = false; try { done = document.execCommand('copy'); } catch (e) {} a.remove();
+    if (!done) try { await navigator.clipboard.writeText(t); done = true; } catch (e) {}
+    return done;
   };
+  $('cp').onclick = async () => { $('cp').textContent = await copy() ? 'Respostas copiadas' : 'Não deu para copiar'; };
+  // O navegador interno do Instagram e do Facebook não imprime.
+  $('pdf').hidden = /Instagram|FBAN|FBAV/.test(navigator.userAgent) || !window.print;
+  $('pdf').onclick = () => { const t = document.title; document.title = 'Briefing ' + vals('marca')[0]; print(); document.title = t; };
   $('wa').addEventListener('click', () => {
-    const box = $('after'); box.hidden = false;
-    box.innerHTML = '<b>Falta tocar em enviar no WhatsApp.</b>Se ele não abriu, copie as respostas e cole na conversa com (16)&nbsp;99767&#8209;1947.<br><button class="lk" type="button">Copiar respostas</button>';
-    const b = box.querySelector('button'); b.onclick = async () => { await copy(); b.textContent = 'Respostas copiadas'; };
+    if (long) copy();
+    $('after').hidden = false;
+    $('after').innerHTML = long
+      ? '<b>Falta colar na conversa e tocar em enviar.</b>Se não aparecer nada ao colar, toque em “Copiar respostas” e tente de novo. O número é (16)&nbsp;99767&#8209;1947.'
+      : '<b>Falta tocar em enviar no WhatsApp.</b>Se ele não abriu, toque em “Copiar respostas” e cole na conversa com (16)&nbsp;99767&#8209;1947.';
   });
   $('cl').onclick = () => {
     if (!confirm('Apagar todas as respostas?')) return;
     f.reset(); f.querySelectorAll('.bad').forEach(q => setErr(q.querySelector('.opts') || q.querySelector('.in'), ''));
-    save(); sync(); go(0);
+    reach = 0; editing = false; sync(); go(0);
   };
 
-  load(); sync(); save();
-  history.replaceState({ s: 0 }, ''); f.hidden = false; show(0);
+  load(); sync();
+  history.replaceState({ s: cur }, ''); f.hidden = false; show(cur);
+  document.fonts?.addEventListener?.('loadingdone', samples);
+  addEventListener('resize', samples);
 }
 </script>
 </body>
